@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1763746664 source:c:\users\hp\downloads\girrafe\justlearning\main.c
+	<stdio.h>
+	<math.h>
+
